@@ -16,10 +16,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T18:42:59Z",
-            "open_issues": 1202,
+            "open_issues": 1206,
             "owner": "Lightning-AI",
             "repo": "pytorch-lightning",
-            "stars": 31466,
+            "stars": 31472,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -44,11 +44,11 @@
             "id": 192640529,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T20:44:32Z",
+            "last_commit": "2026-11-28T02:44:09Z",
             "open_issues": 991,
             "owner": "HumanSignal",
             "repo": "label-studio",
-            "stars": 28778,
+            "stars": 28781,
             "topics": [
               "annotation",
               "annotation-tool",
@@ -90,7 +90,7 @@
             "open_issues": 59,
             "owner": "fivetran",
             "repo": "great_expectations",
-            "stars": 11953,
+            "stars": 11956,
             "topics": [
               "cleandata",
               "data-engineering",
@@ -132,7 +132,7 @@
             "open_issues": 395,
             "owner": "SeldonIO",
             "repo": "seldon-core",
-            "stars": 4781,
+            "stars": 4782,
             "topics": [
               "aiops",
               "deployment",
@@ -404,7 +404,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:42:18.897Z",
+    "last_updated": "2026-11-28T22:58:55.341Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of articles that cover the software engineering best practices for building machine learning applications.",
@@ -416,7 +416,7 @@
       "open_issues": 9,
       "owner": "SE-ML",
       "repo": "awesome-seml",
-      "stars": 1377,
+      "stars": 1376,
       "topics": [
         "awesome",
         "awesome-list",
