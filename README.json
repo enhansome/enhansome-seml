@@ -15,11 +15,11 @@
             "id": 178626720,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T18:42:59Z",
-            "open_issues": 1237,
+            "last_commit": "2026-11-30T11:31:26Z",
+            "open_issues": 1239,
             "owner": "Lightning-AI",
             "repo": "pytorch-lightning",
-            "stars": 31480,
+            "stars": 31483,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -44,11 +44,11 @@
             "id": 192640529,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:44:09Z",
-            "open_issues": 991,
+            "last_commit": "2026-12-01T06:14:01Z",
+            "open_issues": 992,
             "owner": "HumanSignal",
             "repo": "label-studio",
-            "stars": 28787,
+            "stars": 28797,
             "topics": [
               "annotation",
               "annotation-tool",
@@ -90,7 +90,7 @@
             "open_issues": 59,
             "owner": "fivetran",
             "repo": "great_expectations",
-            "stars": 11958,
+            "stars": 11959,
             "topics": [
               "cleandata",
               "data-engineering",
@@ -132,7 +132,7 @@
             "open_issues": 395,
             "owner": "SeldonIO",
             "repo": "seldon-core",
-            "stars": 4782,
+            "stars": 4785,
             "topics": [
               "aiops",
               "deployment",
@@ -159,7 +159,7 @@
             "language": "Jupyter Notebook",
             "license": "NOASSERTION",
             "last_commit": "2025-12-11T16:35:15Z",
-            "open_issues": 153,
+            "open_issues": 154,
             "owner": "SeldonIO",
             "repo": "alibi-detect",
             "stars": 2555,
@@ -197,7 +197,7 @@
             "open_issues": 15,
             "owner": "tensorflow",
             "repo": "data-validation",
-            "stars": 786,
+            "stars": 787,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:19.407Z"
@@ -249,7 +249,7 @@
             "id": 245036506,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-16T14:10:28Z",
+            "last_commit": "2026-11-30T17:55:17Z",
             "open_issues": 1,
             "owner": "microsoft",
             "repo": "archai",
@@ -404,7 +404,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:21:58.782Z",
+    "last_updated": "2026-12-01T07:55:17.989Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of articles that cover the software engineering best practices for building machine learning applications.",
