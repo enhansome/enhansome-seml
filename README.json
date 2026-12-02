@@ -15,11 +15,11 @@
             "id": 178626720,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T11:31:26Z",
-            "open_issues": 1239,
+            "last_commit": "2026-12-02T09:35:23Z",
+            "open_issues": 1236,
             "owner": "Lightning-AI",
             "repo": "pytorch-lightning",
-            "stars": 31483,
+            "stars": 31488,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -44,11 +44,11 @@
             "id": 192640529,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T06:14:01Z",
-            "open_issues": 992,
+            "last_commit": "2026-12-02T14:33:19Z",
+            "open_issues": 986,
             "owner": "HumanSignal",
             "repo": "label-studio",
-            "stars": 28797,
+            "stars": 28807,
             "topics": [
               "annotation",
               "annotation-tool",
@@ -86,11 +86,11 @@
             "id": 103071520,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-17T09:02:44Z",
-            "open_issues": 59,
+            "last_commit": "2026-12-02T07:00:41Z",
+            "open_issues": 62,
             "owner": "fivetran",
             "repo": "great_expectations",
-            "stars": 11959,
+            "stars": 11965,
             "topics": [
               "cleandata",
               "data-engineering",
@@ -197,7 +197,7 @@
             "open_issues": 15,
             "owner": "tensorflow",
             "repo": "data-validation",
-            "stars": 787,
+            "stars": 788,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:19.407Z"
@@ -404,7 +404,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T07:55:17.989Z",
+    "last_updated": "2026-12-02T14:38:13.477Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of articles that cover the software engineering best practices for building machine learning applications.",
